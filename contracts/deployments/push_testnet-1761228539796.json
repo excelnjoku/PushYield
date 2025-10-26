@@ -1,0 +1,13 @@
+{
+  "network": "push_testnet",
+  "chainId": 42101,
+  "contracts": {
+    "PushYieldVault": "0xFdeB00cEe90F8705c2240fE213E9324429E07A3C",
+    "Factory": "0x81b8Bca02580C7d6b636051FDb7baAC436bFb454",
+    "PositionManager": "0xf9b3ac66aed14A2C7D9AA7696841aB6B27a6231e",
+    "WPC": "0xE17DD2E0509f99E9ee9469Cf6634048Ec5a3ADe9"
+  },
+  "treasury": "0xFc2A93710538Ba2395F4BD015F088233bb280994",
+  "deployer": "0xFc2A93710538Ba2395F4BD015F088233bb280994",
+  "timestamp": "2025-10-23T14:08:59.796Z"
+}
